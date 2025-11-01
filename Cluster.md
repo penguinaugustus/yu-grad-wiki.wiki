@@ -50,3 +50,7 @@ automatically)
 ### Computation resources
 use `sinfo` to check partitions and nodes available on the cluster.
 ### Transfer files 
+
+### Mathematica
+[Mathematica Doc](https://docs.ycrc.yale.edu/clusters-at-yale/guides/mathematica/)
+
