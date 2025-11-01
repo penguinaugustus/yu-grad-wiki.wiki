@@ -12,6 +12,12 @@ In my case:
 ```
 ssh yf328@grace.ycrc.yale.edu
 ```
+## Computation resources
+use `sinfo` to check partitions and nodes available on the cluster.
+### Transfer files 
+
+## Mathematica
+[Mathematica Doc](https://docs.ycrc.yale.edu/clusters-at-yale/guides/mathematica/)
 
 ## Storage 
 use `getquota` to check storage.
@@ -47,10 +53,4 @@ automatically)
 > Temporary fast storage for active jobs. Don’t keep important data here.
 </details>
 
-### Computation resources
-use `sinfo` to check partitions and nodes available on the cluster.
-### Transfer files 
-
-### Mathematica
-[Mathematica Doc](https://docs.ycrc.yale.edu/clusters-at-yale/guides/mathematica/)
 
