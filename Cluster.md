@@ -38,6 +38,11 @@ instead of `login1` or `login2`, you’re on a development node.
 `chmod +x scan_cluster.sh`
 `sbatch scan_cluster.sh`
 
+## check your job
+```
+squeue -u yf328
+```
+
 ## Mathematica
 [Mathematica Doc](https://docs.ycrc.yale.edu/clusters-at-yale/guides/mathematica/)
 
