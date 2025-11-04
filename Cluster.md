@@ -14,7 +14,22 @@ ssh yf328@grace.ycrc.yale.edu
 ```
 ## Computation resources
 use `sinfo` to check partitions and nodes available on the cluster.
-### Transfer files 
+
+## Transfer files 
+### From local env to cluster
+drag 
+
+## interactive development environment
+When you log into Grace, you land on a login node, which is only for editing files, submitting jobs, or quick file transfers. You should not run Python simulations directly there. Instead, you can request a temporary interactive compute node with the salloc command: 
+```
+salloc -t 6:00:00 --mem=8G --partition=devel
+```
+```
+salloc --x11 -t 6:00:00 --mem=8G --partition=devel
+```
+(`--x11` allows you to show plots)
+In the terminal, you can check with `hostname`. If you see something like `grace-dev002`
+instead of `login1` or `login2`, you’re on a development node.
 
 ## Mathematica
 [Mathematica Doc](https://docs.ycrc.yale.edu/clusters-at-yale/guides/mathematica/)
