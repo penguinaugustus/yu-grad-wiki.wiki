@@ -14,10 +14,13 @@ ssh yf328@grace.ycrc.yale.edu
 ```
 ## Computation resources
 use `sinfo` to check partitions and nodes available on the cluster.
+TBD 
 
 ## Transfer files 
-### From local env to cluster
-drag 
+### From the local env to the cluster
+Drag your local cluster folder into the VS Code window
+### From the cluster to your local env 
+TBD
 
 ## interactive development environment
 When you log into Grace, you land on a login node, which is only for editing files, submitting jobs, or quick file transfers. You should not run Python simulations directly there. Instead, you can request a temporary interactive compute node with the salloc command: 
