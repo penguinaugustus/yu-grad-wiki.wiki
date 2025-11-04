@@ -34,6 +34,10 @@ salloc --x11 -t 6:00:00 --mem=8G --partition=devel
 In the terminal, you can check with `hostname`. If you see something like `grace-dev002`
 instead of `login1` or `login2`, you’re on a development node.
 
+## slurm
+`chmod +x scan_cluster.sh`
+`sbatch scan_cluster.sh`
+
 ## Mathematica
 [Mathematica Doc](https://docs.ycrc.yale.edu/clusters-at-yale/guides/mathematica/)
 
