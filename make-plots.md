@@ -36,3 +36,8 @@ plt.rcParams.update({'ytick.direction': 'in'})
 plt.rcParams.update({'ytick.major.width': 2.5})
 plt.rcParams.update({'errorbar.capsize': 1.5})
 ```
+
+```
+import matplotlib.pyplot as plt
+plt.style.use("mystyle")
+```
