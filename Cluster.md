@@ -43,6 +43,12 @@ instead of `login1` or `login2`, you’re on a development node.
 squeue -u yf328
 ```
 
+## kill your job
+```
+scancel -u yf328
+```
+
+
 ## Mathematica
 [Mathematica Doc](https://docs.ycrc.yale.edu/clusters-at-yale/guides/mathematica/)
 
